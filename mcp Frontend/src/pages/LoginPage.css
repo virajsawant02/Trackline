@@ -1,0 +1,116 @@
+.login-page {
+  background: var(--ink);
+  min-height: calc(100vh - 64px - 56px); /* minus navbar + footer */
+  display: flex;
+  align-items: center;
+  padding: 64px 0;
+}
+
+.login-page__inner {
+  display: flex;
+  justify-content: center;
+}
+
+.login-panel {
+  width: 100%;
+  max-width: 420px;
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-lg);
+  padding: 36px 32px;
+}
+
+.login-panel__title {
+  margin-top: 14px;
+  font-size: 28px;
+  color: #ffffff;
+}
+
+.login-panel__subtitle {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--text-on-dark-muted);
+}
+
+.login-form {
+  margin-top: 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.login-field label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-on-dark-muted);
+}
+
+.login-field input {
+  padding: 11px 13px;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: var(--panel-alt);
+  color: var(--text-on-dark);
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.login-field input:focus {
+  border-color: var(--accent);
+}
+
+.login-error {
+  font-size: 13px;
+  color: var(--danger);
+}
+
+.login-submit {
+  width: 100%;
+  margin-top: 4px;
+  border: none;
+}
+
+.login-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0 18px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-on-dark-muted);
+}
+
+.login-divider::before,
+.login-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.login-google {
+  display: flex;
+  justify-content: center;
+}
+
+.login-toggle {
+  margin-top: 22px;
+  text-align: center;
+  font-size: 13.5px;
+  color: var(--text-on-dark-muted);
+  cursor: pointer;
+}
+
+.login-toggle span {
+  color: var(--accent);
+  font-weight: 600;
+}
