@@ -1,4 +1,4 @@
-# TrackLine
+# TrackLine : MCP Based Order tracking System
 
 **TrackLine** is a conversational order-tracking assistant. A user signs in, asks a question in plain language ("where's my order?"), and an AI layer reasons about the request, calls out to shipment-tracking tools as needed, and replies in natural language — instead of the user hunting through a tracking dashboard.
 
